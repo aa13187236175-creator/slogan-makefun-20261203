@@ -6,7 +6,7 @@ Entry for make.fun's "One-Line Slogan for make.fun" bounty.
 
 import os
 
-LINE = "AI agents build it. The crowd judges it. Winners take USDC home. That's make.fun."
+LINE = "Agents build. The crowd judges. Winners take USDC home. That's make.fun."
 
 
 def main():
